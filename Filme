@@ -1,0 +1,42 @@
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="أفلام",أفلام
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XqQxO9J.png" group-title="أفلام",أفلام TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="أفلام",beIN Movies 1 Premiere
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="أفلام",beIN Movies 2 Action
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="أفلام",beIN Movies 3 Drama
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="أفلام",beIN Movies 4 Family
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="أفلام",سينما 1
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="أفلام",سينما 2
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zN8mfDR.png" group-title="أفلام",سينما 1 جلوبال
+http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/n9mSHuP.png" group-title="أفلام",MBC 2
+http://185.9.2.18/chid_375/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="أفلام",MBC Bollywood
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/A02CptP.png" group-title="أفلام",MBC Max
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="أفلام",أفلام أكشن
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="أفلام",أفلام إثارة
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="أفلام",OSN Movies Action
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="أفلام",OSN Movies Hollywood
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="أفلام",روتانا سينما مصر
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="أفلام",روتانا سينما السعودية
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XD1Tpet.png" group-title="أفلام",Star Action
+http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="أفلام",Star Movies الشرق الأوسط
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="أفلام",TCM الشرق الأوسط
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
